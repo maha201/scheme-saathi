@@ -3,3 +3,4 @@ dist/
 .vite/
 *.tsbuildinfo
 .env
+apps/api/data/
