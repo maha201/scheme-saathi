@@ -1,0 +1,23 @@
+/* Civic presentation pass: brighter surfaces, clear source provenance, calmer artwork. */
+:root{--green:#18563e;--green2:#43805c;--muted:#728078;--line:#e3eae4;--cream:#f7f9f6;background:#f9fbf9}
+.topbar{background:rgba(255,255,255,.96);border-bottom-color:#e5ebe6;box-shadow:0 2px 10px #143d2305}
+.hero{background:#f0f6f0;border:1px solid #e5eee5;min-height:395px}
+.hero h1{color:#214d38}
+.sun{background:#e2eddf}
+.big-leaf{color:#628e6d;fill:#7ca184}
+.small-leaf{color:#98b69b;fill:#a9c4aa}
+.trust{color:#66766d}
+.section-heading h2,.cta h2{color:#264b37}
+.scheme-card,.steps button,.categories button,.centre,.visit,.checker,.profile-card{border-color:#e3eae4;box-shadow:0 2px 8px #1a412808}
+.scheme-card{position:relative;padding-bottom:14px}
+.scheme-source{display:flex;align-items:center;gap:4px;margin-top:12px;padding-top:10px;border-top:1px solid #edf1ed;color:#477653;text-decoration:none;font-size:9px;line-height:1.4}
+.scheme-source:hover,.modal-source:hover,.modal-apply:hover{text-decoration:underline;color:#225b38}
+.modal-source,.modal-apply{display:flex;align-items:center;gap:6px;width:fit-content;max-width:100%;color:#39724c;font-size:11px;font-weight:600;text-decoration:none;margin-top:12px;line-height:1.5}
+.modal-apply{padding:9px 11px;border:1px solid #dfe9df;border-radius:7px;background:#f7faf6;margin-top:8px}
+.official-note{border:1px solid #e8ede6;background:#f7f9f5}
+.cta{background:#edf5ec;border:1px solid #e2ebe0}
+.checker aside{background:#f2f7f1}
+.category-label{color:#6d8072}
+.page-title h1{color:#244b37}
+.button-primary,.primary{background:#18563e}
+@media(max-width:700px){.hero{background:#f0f6f0}.scheme-source{font-size:9px}}
